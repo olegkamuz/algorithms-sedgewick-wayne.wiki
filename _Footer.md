@@ -1,1 +1,1 @@
-![](https://github.com/olegkamuz/algorithms-sedgewick-wayne/blob/master/url)
+![](https://github.com/olegkamuz/algorithms-sedgewick-wayne/raw/master/mainIdeaAlgirithm.jpg)
